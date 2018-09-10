@@ -18,4 +18,4 @@ ExternEngine engine = ExternEngineBuilder.createExternEngine()
 
 Есть ещё варианты с Configuration в перегрузке: 
 1) `authFromConfiguration` сам попробует аутентифицироваться по логину и паролю, а если их нет — по доверительной аутентификации. Кидает ошибки, если не найдёт нужных данных в `Configuration`.
-2) `createExternEngine(Configuration)` достанет информацию об аккаутне и apiKey из конфига, но тип аутентификации нужно будет задать руками, а все остальные параметры — переопределить.
+2) `createExternEngine(Configuration)` достанет информацию об аккаунте и apiKey из Configuration, но тип аутентификации нужно будет задать руками, а все остальные параметры — переопределить.
