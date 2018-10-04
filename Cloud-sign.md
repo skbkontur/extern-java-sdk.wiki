@@ -22,6 +22,15 @@
 1. `DocflowService#cloudSignReplyDocument`
 1. `DocflowService#cloudSignConfirmReplyDocument`
 
+
+## Облачная расшифровка ответных документов.
+
+Аналогично
+
+1. `DocflowService#cloudDecryptDocumentInit`
+1. `DocflowService#cloudDecryptDocumentConfirm`
+1. `DocflowService#cloudDecryptDocument`
+
 ## Тестирование без смс
 
 Для получения смс кодов на тестовом ExternApi существует смс бот, который в ответ на `requestId` отдаёт смс код подтверждения.
