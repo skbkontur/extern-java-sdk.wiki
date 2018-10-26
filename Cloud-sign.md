@@ -31,8 +31,7 @@
 1. `DocflowService#cloudDecryptDocumentConfirm`
 1. `DocflowService#cloudDecryptDocument`
 
-## Тестирование без смс
+## Тестирование без смс ~и регистраций~ (аутенитификация нужна :с)
 
-Для получения смс кодов на тестовом ExternApi существует смс бот, который в ответ на `requestId` отдаёт смс код подтверждения.
-
-[@cloud_crypt_sms_bot](https://t.me/cloud_crypt_sms_bot)
+Для получения смс кодов на тестовом ExternApi нужно воспользоваться методом апи [GET /v1/get-confirmationcode](http://extern-api.testkontur.ru/swagger/ui/index#/SmsBackdoor).
+В сдк этот метод можно вызвать с помошью `ExternTestMethods`
